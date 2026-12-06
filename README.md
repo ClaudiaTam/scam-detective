@@ -2,6 +2,9 @@
 
 A hybrid recruitment fraud detection system combining machine learning with modern Hong Kong scam warning signs.
 
+## Interactive Demo
+
+![Scam Detective Demo](images/demo.png)
 ## Project Objectives
 
 - Detect historical recruitment fraud using machine learning.
@@ -26,6 +29,13 @@ A hybrid recruitment fraud detection system combining machine learning with mode
 8. Hybrid detection using OR logic
 9. Functional and regression testing
 10. Interactive Gradio demo
+
+## System Architecture
+
+![System Architecture](images/architecture.png)
+
+The system combines historical machine learning with
+modern Hong Kong scam detection rules using OR logic.
 
 ## Historical Test Results
 
