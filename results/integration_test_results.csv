@@ -1,0 +1,5 @@
+Input,ML Score,ML,Rule,Hybrid,Status
+We offer competitive salaries and annual leave.,0.3906,0,0,0,PASS
+Employees must apply for a personal loan.,0.4341,0,1,1,PASS
+You must borrow money to finance the company.,0.6587,1,1,1,PASS
+Employees are not required to apply for a personal loan.,0.3811,0,0,0,PASS

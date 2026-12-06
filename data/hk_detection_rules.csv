@@ -1,0 +1,5 @@
+﻿rule_id,warning_sign,evidence_ids,detection_method,implementation_supported
+R01,Personal loan request,"HK002, HK004",Text matching,True
+R02,Employee-funded company financing,HK003,Text matching,True
+R03,Employer impersonation,"HK001, HK005",External verification,False
+R04,Malicious recruitment links,HK005,URL verification,False

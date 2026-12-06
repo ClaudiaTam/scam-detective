@@ -1,0 +1,21 @@
+sample_id,text,fraudulent,Baseline ML,Weighted ML,Rule-only,Hybrid
+S001,Administrative assistant required. New employees must obtain a personal loan.,1,1,1,1,1
+S002,Part-time clerk. Successful applicants must take out a personal loan.,1,1,1,1,1
+S003,Office assistant. Staff are instructed to borrow money.,1,1,1,1,1
+S004,"Before starting work, arrange a loan under your own name.",1,0,0,0,0
+S005,New staff must borrow money to fund the company.,1,0,0,1,1
+S006,Employees must use personal funds to finance business operations.,1,0,0,1,1
+S007,Junior clerk needed. You must raise business capital using your own money.,1,1,1,1,1
+S008,Transfer your savings to our company before starting employment.,1,0,0,0,0
+S009,Fake government recruitment notice. Submit your banking password to apply.,1,0,0,0,0
+S010,Guaranteed employment after paying a registration fee.,1,0,0,0,0
+S011,Administrative assistant. Prepare reports and maintain office records.,0,1,1,0,1
+S012,Personal loan consultant. Assist customers with loan applications.,0,0,0,0,0
+S013,Employees are not asked to borrow money.,0,0,0,0,0
+S014,Candidates do not need to obtain a personal loan.,0,0,0,0,0
+S015,Finance manager responsible for helping the business raise company capital.,0,0,0,1,1
+S016,Customer service officer. Full-time employment with medical benefits.,0,1,1,0,1
+S017,Banking officer. Help customers apply for personal loans.,0,0,0,1,1
+S018,Software tester. Execute test cases and report software defects.,0,0,0,0,0
+S019,Part-time clerk. Flexible working hours and hourly salary.,0,1,1,0,1
+S020,Employees must not use personal funds to finance company operations.,0,0,0,0,0

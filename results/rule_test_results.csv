@@ -1,0 +1,13 @@
+Test ID,Expected,Actual,Status
+TC001,['R01'],['R01'],PASS
+TC002,['R02'],['R02'],PASS
+TC003,"['R01', 'R02']","['R01', 'R02']",PASS
+TC004,[],[],PASS
+TC005,[],[],PASS
+TC006,[],[],PASS
+TC007,[],[],PASS
+TC008,['R01'],['R01'],PASS
+TC009,[],[],PASS
+TC010,['R01'],['R01'],PASS
+TC011,['R01'],['R01'],PASS
+TC012,['R02'],['R02'],PASS

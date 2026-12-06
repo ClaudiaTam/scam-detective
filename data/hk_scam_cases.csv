@@ -1,0 +1,6 @@
+﻿sample_id,published_date,job_title,scam_type,evidence_summary,detection_stage,source,source_url,source_type,dataset_split
+HK001,2026-01-15,Postman,Employer impersonation,Hongkong Post denied publishing the job advertisement.,Advertisement,Hongkong Post,https://www.news.gov.hk/eng/2026/01/20260115/20260115_164430_998.html,case_summary,development
+HK002,2026-04-16,Administrative Assistant,Personal loan scam,Employee was instructed to obtain personal loans.,After employment,HK Police - ADCC,https://www.adcc.gov.hk/en-hk/alerts-detail/alerts-2044683469105754113.html,case_summary,development
+HK003,2026-04-16,Part-time Clerk,Company financing scam,Employee was instructed to borrow money to finance the company.,After employment,HK Police - ADCC,https://www.adcc.gov.hk/en-hk/alerts-detail/alerts-2044683469105754113.html,case_summary,development
+HK004,2026-04-16,Clerk,Personal loan scam,Employee was asked to obtain loans to raise company capital.,After employment,HK Police - ADCC,https://www.adcc.gov.hk/en-hk/alerts-detail/alerts-2044683469105754113.html,case_summary,development
+HK005,2026-09-07,Executive Officer / Administrative Staff,Employer impersonation and phishing,Fake recruitment posts contained counterfeit logos and malicious links.,Advertisement,ICAC,https://www.icac.org.hk/en/p/press/index_id_5020.html,case_summary,development
