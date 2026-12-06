@@ -4,7 +4,8 @@ A hybrid recruitment fraud detection system combining machine learning with mode
 
 ## Interactive Demo
 
-![Scam Detective Demo](images/demo.png)
+![Scam Detective Demo](images/demo_screenshot.png)
+
 ## Project Objectives
 
 - Detect historical recruitment fraud using machine learning.
